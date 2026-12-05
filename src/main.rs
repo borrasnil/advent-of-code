@@ -1,3 +1,3 @@
 fn main() {
-    println!("Hello, world!");
+    println!("Read the README file to understand how to run this project");
 }
